@@ -105,6 +105,12 @@ TAK.NZ provides custom iconsets based on New Zealand standards:
 | [**Public Safety Vessels Symbology Set**](https://github.com/TAK-NZ/iconset-pubsafety-vessels) | Custom TAK iconset for public safety vessels used in New Zealand emergency management operations |  | ✅ |
 | [**Safeswim**](https://github.com/TAK-NZ/etl-safeswim/tree/main/iconset) | A custom TAK iconset for Safeswim beach water quality and lifeguard patrol status |  | ✅ |
 
+## Mobile Apps
+
+| Platform | Availability |
+|----------|--------------|
+| [Android](https://github.com/TAK-NZ/CloudTAK/releases/tag/android-latest) | ✅ |
+| iOS | ⏳ |
 
 ## Examples
 
