@@ -16,11 +16,11 @@ TAK.NZ gives New Zealand's emergency responders one live, shared map across agen
 
 TAK.NZ runs TAK on AWS. Each layer of the system has its own repository.
 
-The TAK infrastructure is provided through multiple layers, each in a distinct GitHub repo. Layers can be deployed in multiple independent environments. As an example:
+Layers can be deployed in multiple independent environments. As an example:
 
 ```
         PRODUCTION ENVIRONMENT       .         DEMO ENVIRONMENT              .        DEVELOPMENT ENVIRONMENT
-        Domain: tak.nz               .         Domain: try.tak.nz            .        Domain: dev.tak.nz
+        Domain: tak.nz               .         Domain: demo.tak.nz           .        Domain: dev.tak.nz
         Deployed via CI/CD           .         Deployed via CI/CD            .        Deployed manually
                                      .                                       .                
 ┌──────────────┐   ┌──────────────┐  .  ┌──────────────┐   ┌──────────────┐  .  ┌──────────────┐   ┌──────────────┐
@@ -70,7 +70,7 @@ The TAK infrastructure is provided through multiple layers, each in a distinct G
 | [**UtilsInfra**](https://github.com/TAK-NZ/utils-infra)  | Various utility functions | [![Demo Testing Pipeline](https://github.com/TAK-NZ/utils-infra/actions/workflows/demo-deploy.yml/badge.svg)](https://github.com/TAK-NZ/utils-infra/actions/workflows/demo-deploy.yml) [![Production](https://github.com/TAK-NZ/utils-infra/actions/workflows/production-deploy.yml/badge.svg)](https://github.com/TAK-NZ/utils-infra/actions/workflows/production-deploy.yml) |
 | [**AIInfra**](https://github.com/TAK-NZ/ai-infra)  | AI features: chat bot, agents, knowledge bases and tools | [![Demo Testing Pipeline](https://github.com/TAK-NZ/ai-infra/actions/workflows/demo-deploy.yml/badge.svg)](https://github.com/TAK-NZ/ai-infra/actions/workflows/demo-deploy.yml) [![Production](https://github.com/TAK-NZ/ai-infra/actions/workflows/production-deploy.yml/badge.svg)](https://github.com/TAK-NZ/ai-infra/actions/workflows/production-deploy.yml) |
 
-**Deployment Order**: BaseInfra must be deployed first, followed by AuthInfra, TakInfra, Team Manager, CloudTAK, and finally MediaInfra. Each layer imports outputs from layers below via CloudFormation exports.
+**Deployment Order**: BaseInfra must be deployed first, followed by AuthInfra, TakInfra, Team Manager, CloudTAK, MediaInfra, UtilsInfra and finally AIInfra. Each layer imports outputs from layers below via CloudFormation exports.
 
 Each stack is provided in a `Prod` type with full resiliency built-in and a `Dev-Test` type with reduced resiliency for optimized cost. 
 
@@ -118,7 +118,7 @@ TAK.NZ provides custom iconsets based on New Zealand standards:
 
 | Platform | Availability |
 |----------|--------------|
-| [Android](https://github.com/TAK-NZ/CloudTAK/releases/tag/android-latest) | ✅ |
+| [Android](https://github.com/TAK-NZ/CloudTAK/releases/tag/android-latest) | ✅ In Preview |
 | iOS | ⏳ Coming soon |
 
 ## Project Management
@@ -127,7 +127,7 @@ TAK.NZ provides custom iconsets based on New Zealand standards:
 
 ## Acknowledgements
 
-TAK.NZ builds on the work of the [Colorado Centre of Excellence for Advanced Technology Aerial Firefighting](https://github.com/dfpc-coe). The Center is behind [COTAK](https://cotak.gov/), Colorado's free real-time location service for emergency responders.
+TAK.NZ builds on the work of the [Colorado Center of Excellence for Advanced Technology Aerial Firefighting](https://github.com/dfpc-coe). The Center is behind [COTAK](https://cotak.gov/), Colorado's free real-time location service for emergency responders.
 
 ## License
 
