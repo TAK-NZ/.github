@@ -1,11 +1,12 @@
 # Team Awareness Kit for New Zealand (TAK.NZ)
 
-TAK.NZ gives New Zealand's emergency responders one live, shared map across agencies. It's built on the Team Awareness Kit (TAK). 
-Want to use TAK.NZ? Start at docs.tak.nz to create an account, install an app and learn the basics.
-The rest of this page is for people who deploy or develop it.
+TAK.NZ gives New Zealand's emergency responders one live, shared map across agencies. Everyone can see where others are, what is happening and where the hazards are. It's built on the [Team Awareness Kit (TAK)](https://tak.gov/solutions/emergency).
+
+**Want to use TAK.NZ? Start at [docs.tak.nz](https://docs.tak.nz)** to create an account, install an app and learn the basics.
 
 ![TAK.NZ CloudTAK Screenshot](images/TAK-NZ-CloudTAK-Example.png)
-TAK.NZ CloudTAK web based TAK client interface. Various real-time data imported with CloudTAK Extract/Transform/Load (ETL) functions are displayed.
+
+*TAK.NZ in a web browser, showing aircraft, rain radar and weather warnings.*
 
 ## Background
 
