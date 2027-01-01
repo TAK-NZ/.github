@@ -124,10 +124,11 @@ TAK.NZ provides custom iconsets based on New Zealand standards:
 
 - [TAK.NZ Roadmap](https://github.com/orgs/TAK-NZ/projects/2)
 
-Acknowledgements
+## Acknowledgements
+
 TAK.NZ builds on the work of the [Colorado Centre of Excellence for Advanced Technology Aerial Firefighting](https://github.com/dfpc-coe). The Center is behind [COTAK](https://cotak.gov/), Colorado's free real-time location service for emergency responders.
 
 ## License
 
 TAK.NZ is distributed under [AGPL-3.0-only](../LICENSE)\
-Copyright (C) 2025-2026 - Christian Elsen, Team Awareness Kit New Zealand (TAK.NZ)
+Copyright (C) 2025-2027 - Christian Elsen, Team Awareness Kit New Zealand (TAK.NZ)
